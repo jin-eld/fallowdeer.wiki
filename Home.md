@@ -41,3 +41,6 @@ Currently two strategies are being discussed:
 
 * https://ieeexplore.ieee.org/abstract/document/7532404/ Automatic individual holstein friesian cattle identification via selective local coat pattern matching in RGB-D imagery
   
+* https://www.sciencedirect.com/science/article/pii/S1574954123003631 paper on deer face recognition
+
+* https://arxiv.org/pdf/2005.02905.pdf paper on individual animal pattern recognition (focuses on zebras, jaguars and alike)
