@@ -1,8 +1,6 @@
 Testing a random image from the camera with various models:
 
-## Ultralytics Yolo v8
-
-### https://github.com/ultralytics/ultralytics
+### https://github.com/ultralytics/ultralytics (yolov8n.pt)
 
 ![IM_00054_yolov8_scaled](https://github.com/jin-eld/fallowdeer/assets/1308196/41d6cb33-98f9-4e19-b4c9-20beedc4c73c)
 
