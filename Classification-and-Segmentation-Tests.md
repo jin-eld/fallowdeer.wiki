@@ -1,4 +1,18 @@
-Testing a random image from the camera with various models:
+Testing an image that shows multiple deer with various models:
+
+As far as I can tell the best result was achieved with Grounded-SAM.
+
+### Original Image
+
+![IM_00054](https://github.com/jin-eld/fallowdeer/assets/1308196/19a93680-3f65-4c8d-86dc-5d893d53dbe6)
+
+### https://huggingface.co/spaces/IDEA-Research/Grounded-SAM (https://github.com/IDEA-Research/Grounded-Segment-Anything)
+
+![grounded_sam](https://github.com/jin-eld/fallowdeer/assets/1308196/3ce2b2bd-3027-49b4-a78c-0501d0743629)
+
+### https://huggingface.co/spaces/merve/Grounding_DINO_demo
+
+![ground_dino](https://github.com/jin-eld/fallowdeer/assets/1308196/957b3179-7baa-4ea3-8a68-bd72c1443921)
 
 ### https://github.com/ultralytics/ultralytics (yolov8n.pt)
 
